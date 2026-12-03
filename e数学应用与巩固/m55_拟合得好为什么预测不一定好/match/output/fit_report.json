@@ -1,0 +1,51 @@
+{
+  "settings": {
+    "cutoff": "2026-06-30",
+    "stocks": 4,
+    "templates": 12,
+    "min_hits": 8,
+    "quantile": 0.2
+  },
+  "window": 20,
+  "horizon": 20,
+  "seed": 55,
+  "stocks": [
+    "sz000001",
+    "sz000002",
+    "sz000063",
+    "sz000100"
+  ],
+  "candidates_tested": 12,
+  "candidates_eligible": 12,
+  "template": [
+    0.08057142857142875,
+    -0.08822222222222167,
+    -0.0828571428571425
+  ],
+  "template_source": {
+    "stock": "sz000002",
+    "date": "2026-05-26"
+  },
+  "scale": [
+    0.04929360592934337,
+    0.052428649699888724,
+    0.04885008542135227
+  ],
+  "threshold": 2.424520426735777,
+  "train": {
+    "n": 25,
+    "stocks": 4,
+    "hit_median": 0.013077813277354244,
+    "baseline_median": -0.01896787973571047,
+    "difference": 0.032045693013064716
+  },
+  "test": {
+    "n": 9,
+    "stocks": 4,
+    "hit_median": -0.01579640907008864,
+    "baseline_median": -0.015028671959765594,
+    "difference": -0.0007677371103230468
+  },
+  "test_hits": 9,
+  "limitation": "随机窗口可重叠；测试数据之前已参与探索；本实验不等于实际交易。"
+}
